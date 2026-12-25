@@ -35,6 +35,15 @@ final class TVCenter: ObservableObject {
     /// IP con la que se probó por primera vez. Si la TV cambia de dirección, se busca en la red.
     private static let firstGuess = "192.168.137.3"
 
+    /// TV de mentira de las pruebas automáticas.
+    private static var testAddress: String? {
+        #if DEBUG
+        return ProcessInfo.processInfo.environment["TV_IP"]
+        #else
+        return nil
+        #endif
+    }
+
     private var sender: Sender?
     private var monitor: Task<Void, Never>?
     private let keepAlive = KeepAlive()
@@ -52,7 +61,7 @@ final class TVCenter: ObservableObject {
         notice = .info("Buscando la TV…")
         defer { isFinding = false }
         let known = tv?.ip
-        for ip in [known, Self.firstGuess].compactMap({ $0 }) {
+        for ip in [Self.testAddress, known, Self.firstGuess].compactMap({ $0 }) {
             if let found = await TVFinder.describe(ip) { return use(found) }
         }
         let mine = Relay.myAddress(facing: known ?? "192.168.1.1") ?? Relay.myAddress(facing: "8.8.8.8")

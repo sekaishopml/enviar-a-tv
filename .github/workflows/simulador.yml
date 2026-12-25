@@ -1,0 +1,53 @@
+name: Probar en un iPhone simulado
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: simulador
+  cancel-in-progress: true
+
+jobs:
+  pantalla:
+    runs-on: macos-26-intel
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Preparar el proyecto
+        run: |
+          command -v xcodegen || brew install xcodegen
+          xcodegen generate
+          mkdir -p /tmp/fotos
+
+      - name: Usar la app
+        run: |
+          python3 PruebasPantalla/servidor.py > /tmp/servidor.log 2>&1 &
+          ID=$(xcrun simctl list devices available -j | python3 -c "
+          import json, sys
+          found = [(k, d['name'], d['udid']) for k, v in json.load(sys.stdin)['devices'].items() if 'iOS' in k for d in v if d['name'].startswith('iPhone')]
+          print(sorted(found)[-1][2])")
+          xcrun simctl boot "$ID" || true
+          xcrun simctl bootstatus "$ID" -b
+          set -o pipefail
+          TEST_RUNNER_FOTOS=/tmp/fotos xcodebuild test -project EnviarATV.xcodeproj -scheme EnviarATV -destination "id=$ID" \
+            -derivedDataPath salida CODE_SIGNING_ALLOWED=NO 2>&1 | tee /tmp/fotos/registro.txt | grep -E "error:|Test Case|BUILD|TEST" 
+
+      # La rama "capturas" guarda solo las pantallas de la última prueba.
+      - name: Guardar las capturas
+        if: always()
+        run: |
+          curl -s http://127.0.0.1:8080/estado > /tmp/fotos/estado.json || true
+          tail -c 200000 /tmp/fotos/registro.txt > /tmp/fotos/r && mv /tmp/fotos/r /tmp/fotos/registro.txt
+          cp /tmp/servidor.log /tmp/fotos/ || true
+          git checkout --orphan capturas
+          git rm -rfq --cached .
+          cp -R /tmp/fotos capturas-app
+          git add -f capturas-app
+          git -c user.name="github-actions" -c user.email="actions@github.com" commit -qm "Capturas de la prueba ${{ github.run_number }}"
+          git push -qf origin capturas

@@ -37,8 +37,22 @@ targets:
         # La TV solo habla http, y muchas páginas de video también.
         NSAppTransportSecurity:
           NSAllowsArbitraryLoads: true
+  PruebasPantalla:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: PruebasPantalla
+        excludes: ["*.py", "*.mp4"]
+    dependencies:
+      - target: EnviarATV
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sekaishopml.enviaratv.pruebas
+        GENERATE_INFOPLIST_FILE: YES
 schemes:
   EnviarATV:
     build:
       targets:
         EnviarATV: all
+    test:
+      targets: [PruebasPantalla]
