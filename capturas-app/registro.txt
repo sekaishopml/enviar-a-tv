@@ -1,0 +1,958 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test -project EnviarATV.xcodeproj -scheme EnviarATV -destination id=EEF9A131-7D11-41A6-85E9-390B2F04E470 -derivedDataPath salida CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'PruebasPantalla' in project 'EnviarATV'
+        ➜ Explicit dependency on target 'EnviarATV' in project 'EnviarATV'
+    Target 'EnviarATV' in project 'EnviarATV' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/enviar-a-tv/enviar-a-tv/App/Recursos/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+Build description signature: 13b9a1498efe2613e75ba77371258ca1
+Build description path: /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/XCBuildData/13b9a1498efe2613e75ba77371258ca1.xcbuilddata
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv/EnviarATV.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -o /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv/EnviarATV.xcodeproj
+    builtin-create-build-directory /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv/EnviarATV.xcodeproj
+    builtin-create-build-directory /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products
+
+CreateBuildDirectory /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv/EnviarATV.xcodeproj
+    builtin-create-build-directory /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv/EnviarATV.xcodeproj
+    builtin-create-build-directory /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV-29cc5d3dc96269300ad3afe5d1aa8c1f-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv/EnviarATV.xcodeproj
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV-29cc5d3dc96269300ad3afe5d1aa8c1f-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv/EnviarATV.xcodeproj
+    builtin-create-build-directory /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv/EnviarATV.xcodeproj
+    builtin-create-build-directory /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-project-headers.hmap (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla.hmap (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla.hmap
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/empty-PruebasPantalla.plist (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/empty-PruebasPantalla.plist
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla.DependencyMetadataFileList (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla.DependencyStaticMetadataFileList (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-own-target-headers.hmap (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-generated-files.hmap (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-all-target-headers.hmap (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-all-non-framework-target-headers.hmap (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/ProductTypeInfoPlistAdditions.plist (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/ProductTypeInfoPlistAdditions.plist
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla_const_extract_protocols.json (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.SwiftFileList (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.SwiftConstValuesFileList (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.LinkFileList (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla-OutputFileMap.json (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV_const_extract_protocols.json (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.SwiftFileList (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.SwiftConstValuesFileList (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.LinkFileList (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV-OutputFileMap.json (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV.hmap (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV.hmap
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV.DependencyStaticMetadataFileList (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV.DependencyMetadataFileList (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-project-headers.hmap (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-own-target-headers.hmap (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-generated-files.hmap (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-all-target-headers.hmap (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-all-non-framework-target-headers.hmap (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-DebugDylibPath-normal-x86_64.txt (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-DebugDylibInstallName-normal-x86_64.txt (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    write-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-DebugDylibInstallName-normal-x86_64.txt
+
+MkDir /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    /bin/mkdir -p /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest
+
+MkDir /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    /bin/mkdir -p /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app
+
+Ld /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/__preview.dylib normal (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -F/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -install_name @rpath/EnviarATV.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV_dependency_info.dat -o /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/__preview.dylib
+
+MkDir /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_output/unthinned (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    /bin/mkdir -p /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_output/thinned (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    /bin/mkdir -p /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/enviar-a-tv/enviar-a-tv/App/Recursos/Assets.xcassets (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/enviar-a-tv/enviar-a-tv/App/Recursos/Assets.xcassets --compile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region es --target-device iphone --target-device ipad --minimum-deployment-target 16.0 --platform iphonesimulator --bundle-identifier com.sekaishopml.enviaratv --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CpResource /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/detector.js /Users/runner/work/enviar-a-tv/enviar-a-tv/App/Navegador/detector.js (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/enviar-a-tv/enviar-a-tv/App/Navegador/detector.js /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app
+
+CompileAssetCatalogVariant thinned /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app /Users/runner/work/enviar-a-tv/enviar-a-tv/App/Recursos/Assets.xcassets (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/enviar-a-tv/enviar-a-tv/App/Recursos/Assets.xcassets --compile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone18,4 --filter-for-device-os-version 26.5 --development-region es --target-device iphone --target-device ipad --minimum-deployment-target 16.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver EnviarATV normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name EnviarATV -Onone @/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -F /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-generated-files.hmap -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-own-target-headers.hmap -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-project-headers.hmap -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV-Swift.h -working-directory /Users/runner/work/enviar-a-tv/enviar-a-tv -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/ptrauth-9HL3J0LPELBYAGR8ABQBNTEJA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/_Builtin_stdarg-EG9SMVFFYLMO44LLPBXM8P5SW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/DeveloperToolsSupport-2DU22VDYLEE04T9X614XWYR5D.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/_SwiftConcurrencyShims-8W6T3VLE0PQ6TFBZ3KQ133FP4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/_Builtin_stdbool-8K71FW1V7C5JOP4H0IHIQGE5A.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/_Builtin_stddef-6WAUUECCEUMLWV7N8UP6U1CPJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/ptrcheck-4BP6I555CHCBIOHH2ST9JQXGU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/_AvailabilityInternal-828TBMKX7U281B74JWDFURPQV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/SwiftShims-244GE4GDA3YXRQ18PKSHFQQ1P.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/_Builtin_float-79Z5FKTSXEPOTCJZ0Q51PAR5O.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/_DarwinFoundation1-BGQTR4E0ULRR9KGATOCIF9VFN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/_DarwinFoundation2-ATVO54BP8NFQDA0F4LPIGXNA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/_Builtin_limits-94UH4L2DQ9GHKVX6MDWSBJ4JQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/_Builtin_tgmath-CF23P0BV7WJ2CSTYP62T2WQ72.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/_Builtin_stdint-5DXFRLJZ2GHIGGSEMI0AHXY52.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/sys_types-551WXEJQTSL4SKTW63TIAWPXN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/_DarwinFoundation3-DBDMWRMZILMXFXF3QS8RI27TS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/_Builtin_stdatomic-DRKQ4G424RHCPCOTIRN6VQMCS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/_Builtin_inttypes-BKIF09QEOUNL4YFZLVYEGZBCS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/_Builtin_intrinsics-8IJBR8J6M4FW42F7RH21X184K.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/Darwin-3EWEPNLAY3YS5CAXV4L3DGILP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/ObjectiveC-9QBDRI0XUX4XLTNH3PT7051YY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/MachO-AK7OXJVTDO1004FEFXY1M71YV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/os_object-6R7DCW8ZCWJGIJ139Z9IGQKN0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/simd-D7618W6N21PLP5K6CMCFNTJLS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/os_workgroup-5V75VMNO740BMCYL2QXEECE0I.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/Dispatch-E612FAPTGHT3W903PZA5G85AT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/CoreFoundation-8IG0LH1LIS3KM54BEQKEQ8AVA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/dnssd-Q9O0GERL5N35WFQCSJ3UTRIO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/XPC-A1ZN6NNSTGARIZ2UMVXMV63TW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/os-99QNMTDT4U495NLGRU2J3P7J5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/CoreAudioTypes-1FOD0NCNIHBJFIRQJEMCYTVNS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/CFNetwork-6UESGGO79OYOJ6AE1DRSGBL1J.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/CoreAudio-6ZR6PSZRGS0C76QZDX6VZ4MEH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/CoreGraphics-C54OEE3XRA9IM9JLAFQ0Z5AVN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/Security-1TPV3WO8K1A7V0SN0MYMF44KY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/CoreText-BIYW5EZA49R3CAI4RRELQ1XU6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/ImageIO-ER6OS4XSM6W7MQUS8F7WUZQWE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/Foundation-CFBOZA0KN8HASY3VH9OIHJNA0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/Spatial-11CBYOF325XSR52GTQWZPTQIC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/OpenGLES-92ZFTF7D1A2CBESAG0Y2AP8J7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/CoreData-129Z2AJOHAG2R613D5VSGHUKM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/DataDetection-2VRZGP0Y33VXB5PHKP6G0SK5F.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/UserNotifications-3T0WBC5VF6X8L0EL5GJ5LZT9F.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/IOSurface-CFSQF90FVX3S23HN94YR36THG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/OSLog-D3DVNQGR8RU4RNX9ZMXCPBQ8K.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/UIUtilities-89K2DENC59RHWA3BENF0E2JWH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/Symbols-5CLEE5A8E3F27LDIS4B6URHOS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/CoreTransferable-4BNL77HK7L8NZI1ELOBJJZ2U.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/Metal-930D0038O6VCGO0RY6I07IQD0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/UniformTypeIdentifiers-6HJH650F01KY0QRT5RUFAIBSJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/CoreMIDI-BZNUYHRJ2AEHIQCYAE66QB399.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/FileProvider-3LF4NTBZE3DAA4RA5X8COR7DN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/Accessibility-710PQQSUGCNDJI24GETL8J7X7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/AudioToolbox-4DX1OQITW3QDB6CZVH9LM0UCT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/Network-61R8L6KNNKN7RNITSJKI2FOR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/CoreVideo-2J6SP50UTXOWOFXU3UG2X05VW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/QuartzCore-2ANOI9DS83GPJCJCBLPPHCJK5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/CoreImage-4ZMRNWZH2ACM5Z84ESM0KHD2M.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/AVRouting-11XT9IJXPF2OPBGL3944TFSZU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/CoreMedia-I0TVDOEADIOPZZE32JVE3MTE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/SwiftUICore-933WTNSKZ2FPW5VRY02PSQQVG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/UIKit-ECH6EQQX3WUNK83FDYVNI2EOG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/AVFAudio-7SEBXJVRO7RGPRMMHJY2O623.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/MediaToolbox-BZE4MFFAH4T8DU59J8HPUO6ZI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/AVFoundation-EU7ENHMVZKRQLGIDVMLMNE22C.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/SwiftUI-NPOOQ7GMC7BBRJ5V48QO45T5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/WebKit-7IQW2J2Q6OOS6EBPVSHISD6XX.pcm
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ EnviarATV (in target 'EnviarATV' from project 'EnviarATV')
+
+EmitSwiftModule normal x86_64 (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+
+SwiftCompile normal x86_64 Compiling\ Revision.swift,\ Sitio.swift,\ TVCenter.swift,\ TVControl.swift /Users/runner/work/enviar-a-tv/enviar-a-tv/Nucleo/Revision.swift /Users/runner/work/enviar-a-tv/enviar-a-tv/Nucleo/Sitio.swift /Users/runner/work/enviar-a-tv/enviar-a-tv/App/TV/TVCenter.swift /Users/runner/work/enviar-a-tv/enviar-a-tv/Nucleo/TVControl.swift (in target 'EnviarATV' from project 'EnviarATV')
+
+SwiftCompile normal x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/Nucleo/Revision.swift (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/Nucleo/Sitio.swift (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/App/TV/TVCenter.swift (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/Nucleo/TVControl.swift (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+
+SwiftCompile normal x86_64 Compiling\ HTTP.swift,\ KeepAlive.swift,\ MainScreen.swift,\ Retransmisor.swift /Users/runner/work/enviar-a-tv/enviar-a-tv/Nucleo/HTTP.swift /Users/runner/work/enviar-a-tv/enviar-a-tv/App/TV/KeepAlive.swift /Users/runner/work/enviar-a-tv/enviar-a-tv/App/Interfaz/MainScreen.swift /Users/runner/work/enviar-a-tv/enviar-a-tv/Nucleo/Retransmisor.swift (in target 'EnviarATV' from project 'EnviarATV')
+
+SwiftCompile normal x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/Nucleo/HTTP.swift (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/App/TV/KeepAlive.swift (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/App/Interfaz/MainScreen.swift (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/Nucleo/Retransmisor.swift (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+
+SwiftCompile normal x86_64 Compiling\ UPnP.swift,\ Video.swift,\ VideosPanel.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/enviar-a-tv/enviar-a-tv/Nucleo/UPnP.swift /Users/runner/work/enviar-a-tv/enviar-a-tv/Nucleo/Video.swift /Users/runner/work/enviar-a-tv/enviar-a-tv/App/Interfaz/VideosPanel.swift /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'EnviarATV' from project 'EnviarATV')
+
+SwiftCompile normal x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/Nucleo/UPnP.swift (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/Nucleo/Video.swift (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/App/Interfaz/VideosPanel.swift (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for EnviarATV (in target 'EnviarATV' from project 'EnviarATV')
+
+SwiftDriver\ Compilation\ Requirements EnviarATV normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name EnviarATV -Onone @/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -F /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-generated-files.hmap -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-own-target-headers.hmap -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-project-headers.hmap -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV-Swift.h -working-directory /Users/runner/work/enviar-a-tv/enviar-a-tv -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling UPnP.swift, Video.swift, VideosPanel.swift, GeneratedAssetSymbols.swift (in target 'EnviarATV' from project 'EnviarATV')
+
+SwiftCompile normal x86_64 Compiling\ AdBlocker.swift,\ Browser.swift,\ EnviarATVApp.swift,\ Envio.swift,\ HLS.swift /Users/runner/work/enviar-a-tv/enviar-a-tv/App/Navegador/AdBlocker.swift /Users/runner/work/enviar-a-tv/enviar-a-tv/App/Navegador/Browser.swift /Users/runner/work/enviar-a-tv/enviar-a-tv/App/EnviarATVApp.swift /Users/runner/work/enviar-a-tv/enviar-a-tv/Nucleo/Envio.swift /Users/runner/work/enviar-a-tv/enviar-a-tv/Nucleo/HLS.swift (in target 'EnviarATV' from project 'EnviarATV')
+
+SwiftCompile normal x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/App/Navegador/AdBlocker.swift (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+/Users/runner/work/enviar-a-tv/enviar-a-tv/App/Navegador/AdBlocker.swift:21:54: warning: call to main actor-isolated class method 'default()' in a synchronous nonisolated context
+            guard let store = WKContentRuleListStore.default() else { return done.resume(returning: nil) }
+                                                     ^
+WebKit.WKContentRuleListStore.default:2:28: note: calls to class method 'default()' from outside of its actor context are implicitly asynchronous
+@MainActor open class func `default`() -> Self!}
+                           ^
+/Users/runner/work/enviar-a-tv/enviar-a-tv/App/Navegador/AdBlocker.swift:22:19: warning: call to main actor-isolated instance method 'compileContentRuleList(forIdentifier:encodedContentRuleList:completionHandler:)' in a synchronous nonisolated context
+            store.compileContentRuleList(forIdentifier: "anuncios-1", encodedContentRuleList: json) { rules, _ in done.resume(returning: rules) }
+                  ^
+WebKit.WKContentRuleListStore.compileContentRuleList:2:22: note: calls to instance method 'compileContentRuleList(forIdentifier:encodedContentRuleList:completionHandler:)' from outside of its actor context are implicitly asynchronous
+@MainActor open func compileContentRuleList(forIdentifier identifier: String!, encodedContentRuleList: String!, completionHandler: ((WKContentRuleList?, (any Error)?) -> Void)!)}
+                     ^
+
+SwiftCompile normal x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/App/Navegador/Browser.swift (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+/Users/runner/work/enviar-a-tv/enviar-a-tv/App/Navegador/AdBlocker.swift:21:54: warning: call to main actor-isolated class method 'default()' in a synchronous nonisolated context
+            guard let store = WKContentRuleListStore.default() else { return done.resume(returning: nil) }
+                                                     ^
+WebKit.WKContentRuleListStore.default:2:28: note: calls to class method 'default()' from outside of its actor context are implicitly asynchronous
+@MainActor open class func `default`() -> Self!}
+                           ^
+/Users/runner/work/enviar-a-tv/enviar-a-tv/App/Navegador/AdBlocker.swift:22:19: warning: call to main actor-isolated instance method 'compileContentRuleList(forIdentifier:encodedContentRuleList:completionHandler:)' in a synchronous nonisolated context
+            store.compileContentRuleList(forIdentifier: "anuncios-1", encodedContentRuleList: json) { rules, _ in done.resume(returning: rules) }
+                  ^
+WebKit.WKContentRuleListStore.compileContentRuleList:2:22: note: calls to instance method 'compileContentRuleList(forIdentifier:encodedContentRuleList:completionHandler:)' from outside of its actor context are implicitly asynchronous
+@MainActor open func compileContentRuleList(forIdentifier identifier: String!, encodedContentRuleList: String!, completionHandler: ((WKContentRuleList?, (any Error)?) -> Void)!)}
+                     ^
+
+SwiftCompile normal x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/App/EnviarATVApp.swift (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+/Users/runner/work/enviar-a-tv/enviar-a-tv/App/Navegador/AdBlocker.swift:21:54: warning: call to main actor-isolated class method 'default()' in a synchronous nonisolated context
+            guard let store = WKContentRuleListStore.default() else { return done.resume(returning: nil) }
+                                                     ^
+WebKit.WKContentRuleListStore.default:2:28: note: calls to class method 'default()' from outside of its actor context are implicitly asynchronous
+@MainActor open class func `default`() -> Self!}
+                           ^
+/Users/runner/work/enviar-a-tv/enviar-a-tv/App/Navegador/AdBlocker.swift:22:19: warning: call to main actor-isolated instance method 'compileContentRuleList(forIdentifier:encodedContentRuleList:completionHandler:)' in a synchronous nonisolated context
+            store.compileContentRuleList(forIdentifier: "anuncios-1", encodedContentRuleList: json) { rules, _ in done.resume(returning: rules) }
+                  ^
+WebKit.WKContentRuleListStore.compileContentRuleList:2:22: note: calls to instance method 'compileContentRuleList(forIdentifier:encodedContentRuleList:completionHandler:)' from outside of its actor context are implicitly asynchronous
+@MainActor open func compileContentRuleList(forIdentifier identifier: String!, encodedContentRuleList: String!, completionHandler: ((WKContentRuleList?, (any Error)?) -> Void)!)}
+                     ^
+
+SwiftCompile normal x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/Nucleo/Envio.swift (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+/Users/runner/work/enviar-a-tv/enviar-a-tv/App/Navegador/AdBlocker.swift:21:54: warning: call to main actor-isolated class method 'default()' in a synchronous nonisolated context
+            guard let store = WKContentRuleListStore.default() else { return done.resume(returning: nil) }
+                                                     ^
+WebKit.WKContentRuleListStore.default:2:28: note: calls to class method 'default()' from outside of its actor context are implicitly asynchronous
+@MainActor open class func `default`() -> Self!}
+                           ^
+/Users/runner/work/enviar-a-tv/enviar-a-tv/App/Navegador/AdBlocker.swift:22:19: warning: call to main actor-isolated instance method 'compileContentRuleList(forIdentifier:encodedContentRuleList:completionHandler:)' in a synchronous nonisolated context
+            store.compileContentRuleList(forIdentifier: "anuncios-1", encodedContentRuleList: json) { rules, _ in done.resume(returning: rules) }
+                  ^
+WebKit.WKContentRuleListStore.compileContentRuleList:2:22: note: calls to instance method 'compileContentRuleList(forIdentifier:encodedContentRuleList:completionHandler:)' from outside of its actor context are implicitly asynchronous
+@MainActor open func compileContentRuleList(forIdentifier identifier: String!, encodedContentRuleList: String!, completionHandler: ((WKContentRuleList?, (any Error)?) -> Void)!)}
+                     ^
+
+SwiftCompile normal x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/Nucleo/HLS.swift (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+/Users/runner/work/enviar-a-tv/enviar-a-tv/App/Navegador/AdBlocker.swift:21:54: warning: call to main actor-isolated class method 'default()' in a synchronous nonisolated context
+            guard let store = WKContentRuleListStore.default() else { return done.resume(returning: nil) }
+                                                     ^
+WebKit.WKContentRuleListStore.default:2:28: note: calls to class method 'default()' from outside of its actor context are implicitly asynchronous
+@MainActor open class func `default`() -> Self!}
+                           ^
+/Users/runner/work/enviar-a-tv/enviar-a-tv/App/Navegador/AdBlocker.swift:22:19: warning: call to main actor-isolated instance method 'compileContentRuleList(forIdentifier:encodedContentRuleList:completionHandler:)' in a synchronous nonisolated context
+            store.compileContentRuleList(forIdentifier: "anuncios-1", encodedContentRuleList: json) { rules, _ in done.resume(returning: rules) }
+                  ^
+WebKit.WKContentRuleListStore.compileContentRuleList:2:22: note: calls to instance method 'compileContentRuleList(forIdentifier:encodedContentRuleList:completionHandler:)' from outside of its actor context are implicitly asynchronous
+@MainActor open func compileContentRuleList(forIdentifier identifier: String!, encodedContentRuleList: String!, completionHandler: ((WKContentRuleList?, (any Error)?) -> Void)!)}
+                     ^
+
+SwiftMergeGeneratedHeaders /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/DerivedSources/EnviarATV-Swift.h /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV-Swift.h (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-swiftHeaderTool -arch x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV-Swift.h -o /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/DerivedSources/EnviarATV-Swift.h
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Revision.swift, Sitio.swift, TVCenter.swift, TVControl.swift (in target 'EnviarATV' from project 'EnviarATV')
+
+Copy /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.swiftmodule (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.swiftmodule /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.swiftdoc (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.swiftdoc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.swiftmodule/x86_64-apple-ios-simulator.abi.json /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.abi.json (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.abi.json /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.swiftsourceinfo (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.swiftsourceinfo /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriver PruebasPantalla normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PruebasPantalla -Onone @/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-generated-files.hmap -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-own-target-headers.hmap -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-project-headers.hmap -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla-Swift.h -working-directory /Users/runner/work/enviar-a-tv/enviar-a-tv -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling HTTP.swift, KeepAlive.swift, MainScreen.swift, Retransmisor.swift (in target 'EnviarATV' from project 'EnviarATV')
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-4UUW5BN4XKVMPIW8ZS3EEJD7T.pcm
+
+SwiftExplicitDependencyCompileModuleFromInterface x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-1BEGPM7R3CQ32.swiftmodule
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-ARK1L9KULOXMU2YRPUHZFJBC7.pcm
+
+SwiftExplicitDependencyCompileModuleFromInterface x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-TYKLDPVDZ7JT.swiftmodule
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ PruebasPantalla (in target 'PruebasPantalla' from project 'EnviarATV')
+
+SwiftCompile normal x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/PruebasPantalla/PantallaTests.swift (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+
+SwiftCompile normal x86_64 Compiling\ PantallaTests.swift /Users/runner/work/enviar-a-tv/enviar-a-tv/PruebasPantalla/PantallaTests.swift (in target 'PruebasPantalla' from project 'EnviarATV')
+
+SwiftCompile normal x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/PruebasPantalla/PantallaTests.swift (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for PruebasPantalla (in target 'PruebasPantalla' from project 'EnviarATV')
+
+SwiftDriver\ Compilation\ Requirements PruebasPantalla normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PruebasPantalla -Onone @/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-generated-files.hmap -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-own-target-headers.hmap -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-project-headers.hmap -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla-Swift.h -working-directory /Users/runner/work/enviar-a-tv/enviar-a-tv -experimental-emit-module-separately -disable-cmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/DerivedSources/PruebasPantalla-Swift.h /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla-Swift.h (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-swiftHeaderTool -arch x86_64 /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla-Swift.h -o /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/DerivedSources/PruebasPantalla-Swift.h
+
+Copy /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.swiftmodule (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.swiftmodule /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.swiftdoc (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.swiftdoc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla.swiftmodule/x86_64-apple-ios-simulator.abi.json /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.abi.json (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.abi.json /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.swiftsourceinfo (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.swiftsourceinfo /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling AdBlocker.swift, Browser.swift, EnviarATVApp.swift, Envio.swift, HLS.swift (in target 'EnviarATV' from project 'EnviarATV')
+
+SwiftDriver\ Compilation EnviarATV normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name EnviarATV -Onone @/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -F /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-generated-files.hmap -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-own-target-headers.hmap -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-project-headers.hmap -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV-Swift.h -working-directory /Users/runner/work/enviar-a-tv/enviar-a-tv -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling PantallaTests.swift (in target 'PruebasPantalla' from project 'EnviarATV')
+
+SwiftDriver\ Compilation PruebasPantalla normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PruebasPantalla -Onone @/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-generated-files.hmap -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-own-target-headers.hmap -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla-project-headers.hmap -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla-Swift.h -working-directory /Users/runner/work/enviar-a-tv/enviar-a-tv -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/EnviarATV.debug.dylib normal (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -F/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.LinkFileList -install_name @rpath/EnviarATV.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.swiftmodule @/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/EnviarATV.debug.dylib
+
+ConstructStubExecutorLinkFileList /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-ExecutorLinkFileList-normal-x86_64.txt (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    construct-stub-executor-link-file-list /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/EnviarATV.debug.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'EnviarATV' from project 'EnviarATV')
+
+Ld /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/EnviarATV normal (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -F/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV-ExecutorLinkFileList-normal-x86_64.txt /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/EnviarATV.debug.dylib -o /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/EnviarATV
+
+LinkAssetCatalog /Users/runner/work/enviar-a-tv/enviar-a-tv/App/Recursos/Assets.xcassets (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-linkAssetCatalog --thinned /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app --plist-output /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/Assets.car (in target 'EnviarATV' from project 'EnviarATV')
+note: Emplaced /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/AppIcon60x60@2x.png (in target 'EnviarATV' from project 'EnviarATV')
+note: Emplaced /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/AppIcon76x76@2x~ipad.png (in target 'EnviarATV' from project 'EnviarATV')
+
+ProcessInfoPlistFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/Info.plist /Users/runner/work/enviar-a-tv/enviar-a-tv/Generado/Info.plist (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-infoPlistUtility /Users/runner/work/enviar-a-tv/enviar-a-tv/Generado/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/assetcatalog_generated_info.plist -o /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/Info.plist
+
+CopySwiftLibs /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/EnviarATV.debug.dylib --scan-folder /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/Frameworks --scan-folder /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/PlugIns --scan-folder /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/SystemExtensions --scan-folder /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/Extensions --platform iphonesimulator --toolchain /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/5f4a441a6d0a11f2e9b28c67384263afe92320f7/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/5f4a441a6d0a11f2e9b28c67384263afe92320f7/Metal.xctoolchain --module-name EnviarATV --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.sekaishopml.enviaratv --output /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app --target-triple x86_64-apple-ios16.0-simulator --binary-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/EnviarATV --dependency-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV_dependency_info.dat --stringsdata-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.SwiftFileList --metadata-file-list /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/Objects-normal/x86_64/EnviarATV.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-25 09:04:30.106 appintentsmetadataprocessor[38388:103226] Starting appintentsmetadataprocessor export
+2026-12-25 09:04:30.137 appintentsmetadataprocessor[38388:103226] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/Info.plist --temp-dir-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/ssu --bundle-id com.sekaishopml.enviaratv --product-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app --extracted-metadata-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/Metadata.appintents --metadata-file-list /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/EnviarATV.build/EnviarATV.DependencyMetadataFileList --source-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app/Info.plist --archive-ssu-assets
+2026-12-25 09:04:30.217 appintentsnltrainingprocessor[38393:103239] Parsing options for appintentsnltrainingprocessor
+2026-12-25 09:04:30.218 appintentsnltrainingprocessor[38393:103239] Starting AppIntents SSU YAML Generation
+2026-12-25 09:04:30.227 appintentsnltrainingprocessor[38393:103239] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-RegisterExecutionPolicyException /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app
+
+Validate /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-validationUtility /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app (in target 'EnviarATV' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    /usr/bin/touch -c /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/EnviarATV.app
+
+Ld /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest/PruebasPantalla normal (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -bundle -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -L/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -filelist /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.swiftmodule @/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla-linker-args.resp -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -o /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest/PruebasPantalla
+
+ProcessInfoPlistFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest/Info.plist /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/empty-PruebasPantalla.plist (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-infoPlistUtility /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/empty-PruebasPantalla.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/ProductTypeInfoPlistAdditions.plist -o /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest/Info.plist
+
+ExtractAppIntentsMetadata (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/5f4a441a6d0a11f2e9b28c67384263afe92320f7/Metal.xctoolchain --module-name PruebasPantalla --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.sekaishopml.enviaratv.pruebas --output /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest --target-triple x86_64-apple-ios16.0-simulator --binary-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest/PruebasPantalla --dependency-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla_dependency_info.dat --stringsdata-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.SwiftFileList --metadata-file-list /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/Objects-normal/x86_64/PruebasPantalla.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-25 09:04:31.357 appintentsmetadataprocessor[38404:103313] Starting appintentsmetadataprocessor export
+2026-12-25 09:04:31.360 appintentsmetadataprocessor[38404:103313] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest/PruebasPantalla --scan-folder /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest/Frameworks --scan-folder /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest/PlugIns --scan-folder /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest/SystemExtensions --scan-folder /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest/Extensions --platform iphonesimulator --toolchain /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/5f4a441a6d0a11f2e9b28c67384263afe92320f7/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+AppIntentsSSUTraining (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest/Info.plist --temp-dir-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/ssu --bundle-id com.sekaishopml.enviaratv.pruebas --product-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest --extracted-metadata-path /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest/Metadata.appintents --metadata-file-list /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Intermediates.noindex/EnviarATV.build/Debug-iphonesimulator/PruebasPantalla.build/PruebasPantalla.DependencyMetadataFileList --source-file /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest/Info.plist --archive-ssu-assets
+2026-12-25 09:04:31.411 appintentsnltrainingprocessor[38405:103314] Parsing options for appintentsnltrainingprocessor
+2026-12-25 09:04:31.412 appintentsnltrainingprocessor[38405:103314] Starting AppIntents SSU YAML Generation
+2026-12-25 09:04:31.412 appintentsnltrainingprocessor[38405:103314] No AppShortcuts found - Skipping.
+
+MkDir /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    /bin/mkdir -p /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app
+
+CopyPlistFile /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/Info.plist /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-copyPlist --validate --convert xml1 --macro-expansion WRAPPEDPRODUCTNAME PruebasPantalla-Runner --macro-expansion WRAPPEDPRODUCTBUNDLEIDENTIFIER com.sekaishopml.enviaratv.pruebas.xctrunner --macro-expansion TESTPRODUCTNAME PruebasPantalla --macro-expansion TESTPRODUCTBUNDLEIDENTIFIER com.sekaishopml.enviaratv.pruebas --copy-value UIDeviceFamily /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest/Info.plist --outdir /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app -- /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist
+
+CopyAndPreserveArchs /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PruebasPantalla-Runner (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/XCTRunner -output /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PruebasPantalla-Runner -extract x86_64
+
+Copy /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PkgInfo /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app
+
+Copy /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/Frameworks/libXCTestSwiftSupport.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/Frameworks
+
+Copy /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/Frameworks/XCUnit.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/Frameworks
+
+Copy /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/Frameworks/XCUIAutomation.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/Frameworks
+
+Copy /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/Frameworks/XCTestSupport.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/Frameworks
+
+Copy /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/Frameworks/XCTestCore.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/Frameworks
+
+Copy /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/Frameworks/XCTest.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/Frameworks
+
+Copy /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/Frameworks/XCTAutomationSupport.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/Frameworks
+
+Copy /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/Frameworks/Testing.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/Frameworks
+
+RegisterExecutionPolicyException /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    builtin-RegisterExecutionPolicyException /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest
+
+Touch /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest (in target 'PruebasPantalla' from project 'EnviarATV')
+    cd /Users/runner/work/enviar-a-tv/enviar-a-tv
+    /usr/bin/touch -c /Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Build/Products/Debug-iphonesimulator/PruebasPantalla-Runner.app/PlugIns/PruebasPantalla.xctest
+
+2026-12-25 09:05:25.161608+0000 PruebasPantalla-Runner[39739:106782] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-12-25 09:06:26.210.
+Test Suite 'PruebasPantalla.xctest' started at 2026-12-25 09:06:26.212.
+Test Suite 'PantallaTests' started at 2026-12-25 09:06:26.213.
+Test Case '-[PruebasPantalla.PantallaTests testAvisaSiElServidorLoNiega]' started.
+    t =     0.01s Start Test at 2026-12-25 09:06:26.220
+    t =     4.32s Set Up
+    t =     4.34s     Open com.sekaishopml.enviaratv
+    t =     4.34s         Launch com.sekaishopml.enviaratv
+2026-12-25 09:06:33.679 xcodebuild[27760:74749] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-25 09:06:33.680 xcodebuild[27760:74749] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    23.16s             Setting up automation session
+    t =    45.83s             Wait for com.sekaishopml.enviaratv to idle
+    t =    54.06s Waiting 30.0s for "Dirección o búsqueda" TextField to exist
+    t =    55.07s     Checking `Expect predicate `existsNoRetry == 1` for object "Dirección o búsqueda" TextField`
+    t =    55.08s         Checking existence of `"Dirección o búsqueda" TextField`
+    t =    55.66s Tap "Dirección o búsqueda" TextField
+    t =    55.66s     Wait for com.sekaishopml.enviaratv to idle
+    t =    55.69s     Find the "Dirección o búsqueda" TextField
+    t =    55.85s     Check for interrupting elements affecting "Dirección o búsqueda" TextField
+    t =    56.20s     Synthesize event
+    t =    64.97s     Wait for com.sekaishopml.enviaratv to idle
+    t =    72.48s Type 'http://localhost:8...' into "Dirección o búsqueda" TextField
+    t =    72.59s     Wait for com.sekaishopml.enviaratv to idle
+    t =    72.75s     Find the "Dirección o búsqueda" TextField
+    t =    75.56s     Check for interrupting elements affecting "Dirección o búsqueda" TextField
+    t =    75.99s     Synthesize event
+    t =    77.64s     Wait for com.sekaishopml.enviaratv to idle
+    t =    82.96s Waiting 60.0s for "Reproducir" Button to exist
+    t =    83.99s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =    84.02s         Checking existence of `"Reproducir" Button`
+    t =    90.67s         Capturing element debug description
+    t =    90.99s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =    90.99s         Checking existence of `"Reproducir" Button`
+    t =    92.20s         Capturing element debug description
+    t =    93.02s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =    93.02s         Checking existence of `"Reproducir" Button`
+    t =    93.16s         Capturing element debug description
+    t =    93.99s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =    93.99s         Checking existence of `"Reproducir" Button`
+    t =    94.10s         Capturing element debug description
+    t =    94.97s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =    94.97s         Checking existence of `"Reproducir" Button`
+    t =    95.05s         Capturing element debug description
+    t =    96.00s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =    96.00s         Checking existence of `"Reproducir" Button`
+    t =    96.28s         Capturing element debug description
+    t =    96.99s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =    96.99s         Checking existence of `"Reproducir" Button`
+    t =    97.23s         Capturing element debug description
+    t =    98.06s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =    98.06s         Checking existence of `"Reproducir" Button`
+    t =    98.29s         Capturing element debug description
+    t =    98.97s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =    98.98s         Checking existence of `"Reproducir" Button`
+    t =    99.19s         Capturing element debug description
+    t =   100.02s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =   100.02s         Checking existence of `"Reproducir" Button`
+    t =   100.09s         Capturing element debug description
+    t =   101.06s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =   101.07s         Checking existence of `"Reproducir" Button`
+    t =   101.19s         Capturing element debug description
+    t =   102.02s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =   102.02s         Checking existence of `"Reproducir" Button`
+    t =   102.63s         Capturing element debug description
+    t =   103.03s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =   103.04s         Checking existence of `"Reproducir" Button`
+    t =   103.16s         Capturing element debug description
+    t =   103.99s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =   103.99s         Checking existence of `"Reproducir" Button`
+    t =   104.07s         Capturing element debug description
+    t =   105.01s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =   105.01s         Checking existence of `"Reproducir" Button`
+    t =   105.10s         Capturing element debug description
+    t =   106.01s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =   106.01s         Checking existence of `"Reproducir" Button`
+    t =   106.11s         Capturing element debug description
+    t =   107.05s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =   107.06s         Checking existence of `"Reproducir" Button`
+    t =   107.17s         Capturing element debug description
+    t =   107.99s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =   107.99s         Checking existence of `"Reproducir" Button`
+    t =   108.08s         Capturing element debug description
+    t =   108.99s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =   108.99s         Checking existence of `"Reproducir" Button`
+    t =   123.69s         Capturing element debug description
+    t =   124.01s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =   124.01s         Checking existence of `"Reproducir" Button`
+    t =   136.25s Tap "Reproducir" Button
+    t =   136.25s     Wait for com.sekaishopml.enviaratv to idle
+    t =   136.26s     Find the "Reproducir" Button
+    t =   136.43s     Check for interrupting elements affecting "Reproducir" Button
+    t =   136.58s     Synthesize event
+    t =   136.94s     Wait for com.sekaishopml.enviaratv to idle
+    t =   138.39s Waiting 40.0s for "Este servidor no deja enviar el video. Solo se puede ver en su página." StaticText to exist
+    t =   139.42s     Checking `Expect predicate `existsNoRetry == 1` for object "Este servidor no deja enviar el video. Solo se puede ver en su página." StaticText`
+    t =   139.43s         Checking existence of `"Este servidor no deja enviar el video. Solo se puede ver en su página." StaticText`
+    t =   154.40s Checking existence of `"Enviar a la TV" Button`
+    t =   155.84s Tear Down
+Test Case '-[PruebasPantalla.PantallaTests testAvisaSiElServidorLoNiega]' passed (162.032 seconds).
+Test Case '-[PruebasPantalla.PantallaTests testDarPlayYEnviarALaTV]' started.
+    t =     0.00s Start Test at 2026-12-25 09:09:08.254
+    t =     0.05s Set Up
+    t =     0.05s     Open com.sekaishopml.enviaratv
+    t =     0.06s         Launch com.sekaishopml.enviaratv
+    t =     0.06s             Terminate com.sekaishopml.enviaratv:41923
+2026-12-25 09:09:11.390 xcodebuild[27760:74749] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-25 09:09:11.390 xcodebuild[27760:74749] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    10.75s             Setting up automation session
+    t =    17.39s             Wait for com.sekaishopml.enviaratv to idle
+    t =    22.78s Waiting 30.0s for "Dirección o búsqueda" TextField to exist
+    t =    23.82s     Checking `Expect predicate `existsNoRetry == 1` for object "Dirección o búsqueda" TextField`
+    t =    23.82s         Checking existence of `"Dirección o búsqueda" TextField`
+    t =    24.24s Tap "Dirección o búsqueda" TextField
+    t =    24.24s     Wait for com.sekaishopml.enviaratv to idle
+    t =    24.32s     Find the "Dirección o búsqueda" TextField
+    t =    24.77s     Check for interrupting elements affecting "Dirección o búsqueda" TextField
+    t =    25.00s     Synthesize event
+    t =    25.46s     Wait for com.sekaishopml.enviaratv to idle
+    t =    28.19s Type 'http://localhost:8...' into "Dirección o búsqueda" TextField
+    t =    28.19s     Wait for com.sekaishopml.enviaratv to idle
+    t =    28.40s     Find the "Dirección o búsqueda" TextField
+    t =    29.64s     Check for interrupting elements affecting "Dirección o búsqueda" TextField
+    t =    30.09s     Synthesize event
+    t =    30.77s     Wait for com.sekaishopml.enviaratv to idle
+    t =    33.62s Waiting 60.0s for "Reproducir" Button to exist
+    t =    34.65s     Checking `Expect predicate `existsNoRetry == 1` for object "Reproducir" Button`
+    t =    34.65s         Checking existence of `"Reproducir" Button`
+    t =    39.88s Tap "Reproducir" Button
+    t =    39.88s     Wait for com.sekaishopml.enviaratv to idle
+    t =    39.89s     Find the "Reproducir" Button
+    t =    40.20s     Check for interrupting elements affecting "Reproducir" Button
+    t =    40.45s     Synthesize event
+    t =    40.93s     Wait for com.sekaishopml.enviaratv to idle
+    t =    42.52s Waiting 40.0s for "Enviar a la TV" Button to exist
+    t =    43.59s     Checking `Expect predicate `existsNoRetry == 1` for object "Enviar a la TV" Button`
+    t =    43.60s         Checking existence of `"Enviar a la TV" Button`
+    t =    51.98s         Capturing element debug description
+    t =    52.61s     Checking `Expect predicate `existsNoRetry == 1` for object "Enviar a la TV" Button`
+    t =    52.62s         Checking existence of `"Enviar a la TV" Button`
+    t =    57.61s Waiting 20.0s for StaticText (First Match) to exist
+    t =    58.67s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    58.67s         Checking existence of `StaticText (First Match)`
+    t =    70.02s Tap "Enviar a la TV" Button
+    t =    70.03s     Wait for com.sekaishopml.enviaratv to idle
+    t =    70.04s     Find the "Enviar a la TV" Button
+    t =    71.82s     Check for interrupting elements affecting "Enviar a la TV" Button
+    t =    72.14s     Synthesize event
+    t =    72.51s     Wait for com.sekaishopml.enviaratv to idle
+    t =    74.09s Waiting 60.0s for "Pausar" Button to exist
+    t =    75.17s     Checking `Expect predicate `existsNoRetry == 1` for object "Pausar" Button`
+    t =    75.17s         Checking existence of `"Pausar" Button`
+    t =    77.39s         Capturing element debug description
+    t =    78.20s     Checking `Expect predicate `existsNoRetry == 1` for object "Pausar" Button`
+    t =    78.23s         Checking existence of `"Pausar" Button`
+    t =    80.32s         Capturing element debug description
+    t =    81.15s     Checking `Expect predicate `existsNoRetry == 1` for object "Pausar" Button`
+    t =    81.15s         Checking existence of `"Pausar" Button`
+    t =    86.30s         Capturing element debug description
+    t =    87.10s     Checking `Expect predicate `existsNoRetry == 1` for object "Pausar" Button`
+    t =    87.10s         Checking existence of `"Pausar" Button`
+    t =    91.04s Tap "Pausar" Button
+    t =    91.05s     Wait for com.sekaishopml.enviaratv to idle
+    t =    91.06s     Find the "Pausar" Button
+    t =    91.60s     Check for interrupting elements affecting "pause.fill" Button
+    t =    92.21s     Synthesize event
+    t =    92.60s     Wait for com.sekaishopml.enviaratv to idle
+    t =    99.64s Waiting 20.0s for "Seguir" Button to exist
+    t =   100.76s     Checking `Expect predicate `existsNoRetry == 1` for object "Seguir" Button`
+    t =   100.78s         Checking existence of `"Seguir" Button`
+    t =   101.83s Tap "Subir volumen" Button
+    t =   101.83s     Wait for com.sekaishopml.enviaratv to idle
+    t =   101.85s     Find the "Subir volumen" Button
+    t =   102.23s     Check for interrupting elements affecting "speaker.plus.fill" Button
+    t =   102.63s     Synthesize event
+    t =   103.65s     Wait for com.sekaishopml.enviaratv to idle
+    t =   103.78s Tap "Adelantar 30 segundos" Button
+    t =   103.78s     Wait for com.sekaishopml.enviaratv to idle
+    t =   103.88s     Find the "Adelantar 30 segundos" Button
+    t =   106.66s     Check for interrupting elements affecting "goforward.30" Button
+    t =   107.15s     Synthesize event
+    t =   107.51s     Wait for com.sekaishopml.enviaratv to idle
+2026-12-25 09:10:58.836382+0000 PruebasPantalla-Runner[39739:106782] [CFNetwork Performance Diagnostic] __delegate_identifier__:Performance Diagnostics__:::____message__:Synchronous URL loading of http://127.0.0.1:8080/estado should not occur on this application's main thread as it may lead to UI unresponsiveness. Please switch to an asynchronous networking API such as URLSession.
+    t =   118.87s Tap "Cerrar" Button
+    t =   118.87s     Wait for com.sekaishopml.enviaratv to idle
+    t =   118.89s     Find the "Cerrar" Button
+    t =   130.29s     Check for interrupting elements affecting "Cerrar" Button
+    t =   130.77s     Synthesize event
+    t =   131.51s     Wait for com.sekaishopml.enviaratv to idle
+    t =   132.85s Waiting 10.0s for "En la TV" Button to exist
+    t =   133.86s     Checking `Expect predicate `existsNoRetry == 1` for object "En la TV" Button`
+    t =   133.86s         Checking existence of `"En la TV" Button`
+    t =   137.85s Find the "Dirección o búsqueda" TextField
+    t =   138.51s Tear Down
+Test Case '-[PruebasPantalla.PantallaTests testDarPlayYEnviarALaTV]' passed (140.204 seconds).
+Test Suite 'PantallaTests' passed at 2026-12-25 09:11:28.459.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 302.236 (302.246) seconds
+Test Suite 'PruebasPantalla.xctest' passed at 2026-12-25 09:11:28.462.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 302.236 (302.250) seconds
+Test Suite 'All tests' passed at 2026-12-25 09:11:28.464.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 302.236 (302.253) seconds
+2026-12-25 09:14:12.021 xcodebuild[27760:74749] [MT] IDETestOperationsObserverDebug: 579.851 elapsed -- Testing started completed.
+2026-12-25 09:14:12.021 xcodebuild[27760:74749] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 09:14:12.021 xcodebuild[27760:74749] [MT] IDETestOperationsObserverDebug: 579.851 sec, +579.851 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/enviar-a-tv/enviar-a-tv/salida/Logs/Test/Test-EnviarATV-2026.12.25_08-57-42-+0000.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started
