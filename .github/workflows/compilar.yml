@@ -1,0 +1,52 @@
+name: Compilar
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: compilar
+  cancel-in-progress: true
+
+jobs:
+  app:
+    runs-on: macos-26
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Probar la lógica
+        run: swift test
+
+      - name: Preparar el proyecto
+        run: |
+          command -v xcodegen || brew install xcodegen
+          sed -i '' "s/CURRENT_PROJECT_VERSION: .*/CURRENT_PROJECT_VERSION: \"${{ github.run_number }}\"/" project.yml
+          xcodegen generate
+
+      # Sin firma: SideStore la firma en el iPhone con la cuenta de Apple de su dueño.
+      - name: Compilar para iPhone
+        run: |
+          set -o pipefail
+          xcodebuild -project EnviarATV.xcodeproj -scheme EnviarATV -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath salida \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build | tee compilacion.log | grep -E "error:|warning: .*App/|BUILD" || { tail -60 compilacion.log; exit 1; }
+
+      - name: Empaquetar
+        run: |
+          mkdir Payload
+          cp -R salida/Build/Products/Release-iphoneos/EnviarATV.app Payload/
+          zip -qry EnviarATV.ipa Payload
+          ls -lh EnviarATV.ipa
+
+      - name: Publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v1.0.${{ github.run_number }}" EnviarATV.ipa --target "$GITHUB_SHA" \
+            --title "Enviar a TV 1.0 (${{ github.run_number }})" \
+            --notes "Abre EnviarATV.ipa con SideStore para instalarla en el iPhone."

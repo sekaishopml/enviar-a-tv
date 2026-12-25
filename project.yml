@@ -1,0 +1,44 @@
+name: EnviarATV
+options:
+  bundleIdPrefix: com.sekaishopml
+  deploymentTarget:
+    iOS: "16.0"
+  developmentLanguage: es
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    TARGETED_DEVICE_FAMILY: "1,2"
+targets:
+  EnviarATV:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+      - path: Nucleo
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sekaishopml.enviaratv
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    info:
+      path: Generado/Info.plist
+      properties:
+        CFBundleDisplayName: Enviar a TV
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        # Con audio en segundo plano, la retransmisión sigue al cambiar de app.
+        UIBackgroundModes: [audio]
+        NSLocalNetworkUsageDescription: Para encontrar tu TV y enviarle el video por el wifi.
+        # La TV solo habla http, y muchas páginas de video también.
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+schemes:
+  EnviarATV:
+    build:
+      targets:
+        EnviarATV: all
