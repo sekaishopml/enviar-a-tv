@@ -14,8 +14,9 @@ concurrency:
 
 jobs:
   app:
-    runs-on: macos-26
-    timeout-minutes: 40
+    # Las Mac ARM de GitHub suelen estar llenas y la compilación se cancela sola. Las Intel arrancan antes.
+    runs-on: macos-26-intel
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
 
